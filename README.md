@@ -55,7 +55,6 @@ The Titanic dataset is one of the most popular beginner datasets in machine lear
 Evaluation metrics used include:
 
 - Accuracy Score
-- Confusion Matrix
 - Classification Report
 
 ---
